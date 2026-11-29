@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-29T05:33:36.325Z",
+  "fetchedAt": "2026-11-29T15:01:52.400Z",
   "categories": {
     "alerts": {
       "name": "alerts",
@@ -30022,6 +30022,25 @@
   "totalRingtones": 250,
   "pullRequests": [
     {
+      "number": 413,
+      "title": "Add LLDP Port Info reconnaissance payload",
+      "state": "open",
+      "merged": false,
+      "author": "ItsNix",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/7952042?v=4",
+      "authorUrl": "https://github.com/ItsNix",
+      "body": "## What it does\n\nPlug a USB Ethernet adapter into a wall jack or switch port and the Pager shows which switch and port it lands on, read from the switch's own LLDP (or Cisco CDP) announcement. Handy for tracing unlabeled jacks.\n\nIt is listen-only: the payload never transmits a frame.\n\nShown on screen and saved to `/root/loot/lldp/` as a `.txt` summary plus the raw `.pcap`:\n\n- Switch name, port and port description\n- VLAN (PVID / native VLAN) and VLAN names\n- Management IP, chassis ID, source MAC, platform, capabilities\n- The IP the port handed the Pager, if any\n\n## Picking the right device\n\nLLDP sent to the nearest-bridge address (`01:80:c2:00:00:0e`) is not forwarded by a standards-following switch, so it can only come from the device on the cable. CDP gets flooded by switches that don't speak it, so a CDP frame may come from a device several switches away.\n\nThe payload collects frames, ranks the senders (nearest-bridge LLDP > other LLDP > CDP, with a bonus for Bridge/Switch capability), shows the best one, and lists the rest as `Also heard`. A `Match:` line says how sure it is, and it warns when only CDP was heard or when several devices answer as direct neighbors.\n\n## Requirements\n\n- USB Ethernet adapter in the USB-A port (`eth1`); falls back to offering `eth0`\n- No installs: uses only the `tcpdump` that ships with the firmware\n\n## Testing\n\nTested on live switch ports on firmware 2.1.0 with:\n\n- the Glytch Ethernet Mod\n- a StarTech dual-port USB Ethernet adapter\n\nThe test network was a UniFi switch with a MikroTik router elsewhere on the LAN sending CDP. v1.0 sometimes picked that flooded CDP frame over the switch; v1.1 (this version) adds the sender ranking to fix it, and its decoder was also checked against the saved captures with `payload.sh --parse`.\n\nOptions, loot layout and LED states are covered in the payload's README.\n\n",
+      "createdAt": "2026-11-29T09:56:02Z",
+      "updatedAt": "2026-11-29T09:58:46Z",
+      "closedAt": null,
+      "mergedAt": null,
+      "htmlUrl": "https://github.com/hak5/wifipineapplepager-payloads/pull/413",
+      "repo": "wifipineapplepager-payloads",
+      "labels": [],
+      "comments": 0,
+      "draft": false
+    },
+    {
       "number": 412,
       "title": "Added OMG_Remote",
       "state": "open",
@@ -30088,7 +30107,7 @@
       "authorUrl": "https://github.com/valleytechsolutions",
       "body": "Adds `library/user/reconnaissance/quartermaster`: Quartermaster, a Wi-Fi, Bluetooth LE and LoRa mesh wardriver with its own full-screen interface for the Pager.\n\n## What it does\n\n- **Wi-Fi wardriving:** reads every frame from PineAP's `wlan1mon` on 2.4, 5 and 6 GHz. It is read-only and never changes the channel, so PineAP keeps running.\n- **Bluetooth LE wardriving:** a raw HCI scan. It never connects or pairs.\n- **LoRa mesh nodes and LoRaWAN:** Meshtastic, MeshCore and LoRaWAN from any USB LoRa radio, found automatically: CH341 sticks (MeshToad, MeshStick, Glytch Mesh Mod), a radio run by `meshtasticd`, or a Meshtastic board on USB. Receive only.\n- **Logs and uploads:** WiGLE CSV logs in `/root/loot/quartermaster`, with uploads to WiGLE, WDGWars and Wardrift. Keys are entered on the Pager or from a phone, never in `payload.sh`.\n- **Drive Alerts:** Flock cameras, Axon body cameras, Meta glasses and more, with buzzer, vibration and LEDs.\n- **Recon:** a surveillance device survey.\n- **Screen:** a 480x222 interface for the D-pad. Hold red for 2 seconds to exit, and the screen goes back with `UI_RELEASE`.\n\n## Payload rules\n\n- **Header:** standard `payload.sh` header, Category Reconnaissance.\n- **No binaries and no staged downloads:** plain Python and Bash. Drawing goes straight to `/dev/fb0` with Pillow.\n- **Packages:** asks with `CONFIRMATION_DIALOG` before installing `python3`, `python3-pillow` and `python3-pyserial` to `/mmc` with `opkg -d mmc`.\n- **README:** controls, files and credits are in the payload's README. Source and tests are at https://github.com/valleytechsolutions/Quartermaster-Pager.\n\nTested on a WiFi Pineapple Pager.\n\n## Credits\n\nSquachWatch by Talking Sasquach (via SquachWatch-CYD by skizzophrenic, GPL-3.0), flock-you by colonelpanichacks (MIT), Dragon Detector (MIT), nyanBOX by jbohack, ESP32 Marauder by justcallmekoko, and Meshtastic's CH341 device configurations.\n\nGPL-3.0, Valleytech Solutions.",
       "createdAt": "2026-11-27T04:10:06Z",
-      "updatedAt": "2026-11-29T05:04:38Z",
+      "updatedAt": "2026-11-29T07:24:56Z",
       "closedAt": null,
       "mergedAt": null,
       "htmlUrl": "https://github.com/hak5/wifipineapplepager-payloads/pull/411",
