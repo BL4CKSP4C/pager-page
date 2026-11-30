@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-29T22:28:05.011Z",
+  "fetchedAt": "2026-11-30T06:06:11.535Z",
   "categories": {
     "alerts": {
       "name": "alerts",
@@ -30021,6 +30021,25 @@
   ],
   "totalRingtones": 250,
   "pullRequests": [
+    {
+      "number": 160,
+      "title": "Add Shard theme",
+      "state": "open",
+      "merged": false,
+      "author": "rootjunky",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/23104715?v=4",
+      "authorUrl": "https://github.com/rootjunky",
+      "body": "Adds **Shard**, a colourful, sharp-edged theme that changes the Pager's layout as well as its art.\n\n![Shard home screen](https://raw.githubusercontent.com/rootjunky/wifipineapplepager-themes/shard-theme/themes/shard/screenshot.png)\n\nEverything is built from slanted tiles, cut-corner panels and translucent \"shards\" in seven colours on a deep indigo base. Each section keeps its own colour from its home tile through all its screens: Portal violet, Alerts orange, Payloads pink, Recon cyan, PineAP lime, Settings yellow.\n\n- **Home:** a 3x2 grid of large slanted tiles numbered 01–06. The selected tile fills with its colour.\n- **Settings and PineAP:** the panes are swapped. Items are on the left, and categories sit on a colour-coded rail on the right, with the open category shown as a solid tab. The d-pad is mirrored to match: **LEFT** opens a category (or an item's help screen) and **RIGHT** goes back.\n- **List screens** (Payloads, Alerts, Recon payloads, Pager Portal): the list moves to the left edge and the artwork to the right.\n- **Selection:** every selectable row gets a slanted highlight bar with yellow text.\n- **Switches:** new slanted switches (lime when ON, outlined with a pink knob when OFF). Radio buttons are diamonds; checkboxes are square with a lime check.\n- **Everything else:** dialogs coloured by type, all 6 keyboards (one colour per key row, stock key positions so every key stays on the firmware's hit box), boot animation, lock screens, battery, overheat and dimming warnings, update screens. QR codes are untouched so they still scan.\n\n**Details**\n- Directory: `themes/shard/`, with `theme.json`, `assets/`, `components/` and `README.md`.\n- Tested on a WiFi Pineapple Pager running firmware 2.1.0 (theme framework 0.9). Built from stock Wargames 2.0.0.\n- All artwork is original and drawn with code.\n- Only `themes/shard/` is changed.\n\n🤖 Generated with [Claude Code](https://claude.com/claude-code)\n",
+      "createdAt": "2026-11-29T23:48:05Z",
+      "updatedAt": "2026-11-29T23:48:05Z",
+      "closedAt": null,
+      "mergedAt": null,
+      "htmlUrl": "https://github.com/hak5/wifipineapplepager-themes/pull/160",
+      "repo": "wifipineapplepager-themes",
+      "labels": [],
+      "comments": 0,
+      "draft": false
+    },
     {
       "number": 413,
       "title": "Add LLDP Port Info reconnaissance payload",
