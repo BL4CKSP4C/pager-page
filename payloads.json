@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-06T12:52:27.745Z",
+  "fetchedAt": "2026-12-06T21:37:40.944Z",
   "categories": {
     "alerts": {
       "name": "alerts",
@@ -30021,6 +30021,25 @@
   ],
   "totalRingtones": 250,
   "pullRequests": [
+    {
+      "number": 414,
+      "title": "Rename README.txt to README.md",
+      "state": "closed",
+      "merged": false,
+      "author": "Mr-Ender8",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/209712284?v=4",
+      "authorUrl": "https://github.com/Mr-Ender8",
+      "body": "",
+      "createdAt": "2026-12-06T15:44:05Z",
+      "updatedAt": "2026-12-06T15:46:11Z",
+      "closedAt": "2026-12-06T15:45:34Z",
+      "mergedAt": null,
+      "htmlUrl": "https://github.com/hak5/wifipineapplepager-payloads/pull/414",
+      "repo": "wifipineapplepager-payloads",
+      "labels": [],
+      "comments": 0,
+      "draft": false
+    },
     {
       "number": 162,
       "title": "Add Dracula Seuss Pager theme",
