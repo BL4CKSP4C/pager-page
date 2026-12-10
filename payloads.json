@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-09T17:38:25.637Z",
+  "fetchedAt": "2026-12-10T07:20:41.556Z",
   "categories": {
     "alerts": {
       "name": "alerts",
@@ -30022,6 +30022,25 @@
   "totalRingtones": 250,
   "pullRequests": [
     {
+      "number": 418,
+      "title": "Add SSID Pool Manager",
+      "state": "open",
+      "merged": false,
+      "author": "LenartBucar",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/26526085?v=4",
+      "authorUrl": "https://github.com/LenartBucar",
+      "body": "Add a payload under `user/general` to manage multiple different SSID Pools.",
+      "createdAt": "2026-12-09T22:37:14Z",
+      "updatedAt": "2026-12-09T22:37:14Z",
+      "closedAt": null,
+      "mergedAt": null,
+      "htmlUrl": "https://github.com/hak5/wifipineapplepager-payloads/pull/418",
+      "repo": "wifipineapplepager-payloads",
+      "labels": [],
+      "comments": 0,
+      "draft": false
+    },
+    {
       "number": 417,
       "title": "fixed an error ",
       "state": "open",
@@ -33896,9 +33915,9 @@
       "title": "FoxHunter ",
       "state": "closed",
       "merged": false,
-      "author": "FBG0x00",
+      "author": "Fbg0x00",
       "authorAvatar": "https://avatars.githubusercontent.com/u/128834935?v=4",
-      "authorUrl": "https://github.com/FBG0x00",
+      "authorUrl": "https://github.com/Fbg0x00",
       "body": "Deauth Flood Detection Alert",
       "createdAt": "2026-02-28T22:46:46Z",
       "updatedAt": "2026-03-02T22:45:17Z",
