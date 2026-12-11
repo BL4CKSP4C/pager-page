@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-11T01:04:19.435Z",
+  "fetchedAt": "2026-12-11T17:37:40.012Z",
   "categories": {
     "alerts": {
       "name": "alerts",
@@ -30021,6 +30021,25 @@
   ],
   "totalRingtones": 250,
   "pullRequests": [
+    {
+      "number": 419,
+      "title": "Add MeshGT LoRa Messenger 1.0.1",
+      "state": "open",
+      "merged": false,
+      "author": "glytchtech",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/6943735?v=4",
+      "authorUrl": "https://github.com/glytchtech",
+      "body": "Adds MeshGT LoRa Messenger, a native Meshtastic and MeshCore messaging payload for the Pager. This PR contains the launcher and README with previews; the launcher downloads the runtime from the MeshGT GitHub release.",
+      "createdAt": "2026-12-11T03:26:07Z",
+      "updatedAt": "2026-12-11T03:26:07Z",
+      "closedAt": null,
+      "mergedAt": null,
+      "htmlUrl": "https://github.com/hak5/wifipineapplepager-payloads/pull/419",
+      "repo": "wifipineapplepager-payloads",
+      "labels": [],
+      "comments": 0,
+      "draft": false
+    },
     {
       "number": 418,
       "title": "Add SSID Pool Manager",
