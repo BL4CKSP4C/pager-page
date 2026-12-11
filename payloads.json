@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-10T07:20:41.556Z",
+  "fetchedAt": "2026-12-11T01:04:19.435Z",
   "categories": {
     "alerts": {
       "name": "alerts",
@@ -30031,7 +30031,7 @@
       "authorUrl": "https://github.com/LenartBucar",
       "body": "Add a payload under `user/general` to manage multiple different SSID Pools.",
       "createdAt": "2026-12-09T22:37:14Z",
-      "updatedAt": "2026-12-09T22:37:14Z",
+      "updatedAt": "2026-12-10T16:42:14Z",
       "closedAt": null,
       "mergedAt": null,
       "htmlUrl": "https://github.com/hak5/wifipineapplepager-payloads/pull/418",
