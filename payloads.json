@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-12T09:10:00.604Z",
+  "fetchedAt": "2026-12-13T01:48:12.549Z",
   "categories": {
     "alerts": {
       "name": "alerts",
@@ -30664,7 +30664,7 @@
       "authorUrl": "https://github.com/sinXne0",
       "body": "Adds **KEYSMITH**, a Pager payload that derives factory-default WPA keys from the SSID and BSSID broadcast by an access point, verifies the key with a real 4-way handshake, joins the network and displays the plaintext PSK on the 480x222 screen.\n\n- No deauth, no wordlist and no handshake capture: the key is computed from public beacon data, then proved by association.\n- 42 generator algorithms and RouterKeygen's SSID/BSSID matcher rules are ported to Python. Upstream RouterKeygen (Rui Araújo / Luís Fonseca, GPLv3) is credited in the payload README and its license is bundled; KEYSMITH is GPLv3 as a derivative work.\n- Only **phy1** is used. phy0, the Pager's management uplink, is never scanned or reconfigured.\n- Engine and UI are separate processes, so slow derivations never freeze the display and a crashed UI cannot leave the radio configured.\n- Graceful derive-only mode if `wpa_supplicant` is unavailable; the key is still shown and marked unverified.\n- DHCP hook does not install a default route or touch `/etc/resolv.conf`.\n- Self-locating scripts, bundled Pager 2.x installer helper, and bundled firmware display library.\n- 76 hardware-free tests pass, including all 40 upstream RouterKeygen vectors. An end-to-end fake-hardware smoke test produced a verified key, lease and loot files.\n\n**Authorized testing only.** KEYSMITH associates with the selected network. Use it only on networks you own or have written permission to test.",
       "createdAt": "2026-11-18T22:47:59Z",
-      "updatedAt": "2026-11-18T22:47:59Z",
+      "updatedAt": "2026-12-12T14:02:43Z",
       "closedAt": null,
       "mergedAt": null,
       "htmlUrl": "https://github.com/hak5/wifipineapplepager-payloads/pull/405",
@@ -31100,7 +31100,7 @@
       "authorUrl": "https://github.com/sinXne0",
       "body": "## SCALPEL - Surgical Handshake Capture\n\nA Recon payload that deterministically captures a WPA/WPA2 handshake for the selected access point — no blanket deauth, minimal disruption — and reports the hashcat-ready result.\n\n**What it does**\n- Reads the selected AP/client from the recon environment (`_RECON_SELECTED_AP_*` / `_RECON_SELECTED_CLIENT_*`)\n- Refuses non-PSK targets (WPA3/SAE/OWE/OPEN/WEP have no crackable handshake)\n- Locks the recon engine to the AP's channel via `PINEAPPLE_EXAMINE_BSSID`\n- Optionally deauthenticates one client (`DEAUTH_CLIENT`) to force a reconnect\n- Watches `/root/loot/handshakes/` for a new `.22000` (hccapx) record matching the target BSSID and stops the instant one lands\n- Three modes: **active** (deauth), **passive** (lock-and-wait), **auto** (prompt)\n\n**Loot:** `/root/loot/handshakes/` (native `.pcap` + `.22000`), ready for `scp` and hashcat `-m 22000`.\n\n**Requirements:** none — uses only the Pager's native recon/PineAP commands (`PINEAPPLE_EXAMINE_BSSID`, `DEAUTH_CLIENT`, `WIFI_PCAP_START/STOP`) and DuckyScript helpers.\n\n**Notes**\n- Authorized testing only — scope gate on launch.\n- DFS (5 GHz) and 6 GHz channels can't be deauthed; falls back to passive lock-and-wait.\n- PMF/802.11w clients ignore injected deauth; waits for a natural reconnect.\n- Half-handshakes (M1+M2) are still crackable via the native `.22000` output.\n\nWorks as both an AP payload and a client payload (single-device surgical deauth).\n",
       "createdAt": "2026-11-11T00:31:06Z",
-      "updatedAt": "2026-11-11T00:53:53Z",
+      "updatedAt": "2026-12-12T14:03:17Z",
       "closedAt": null,
       "mergedAt": null,
       "htmlUrl": "https://github.com/hak5/wifipineapplepager-payloads/pull/393",
