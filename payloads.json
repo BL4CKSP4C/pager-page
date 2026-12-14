@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-13T15:30:47.151Z",
+  "fetchedAt": "2026-12-14T06:04:19.260Z",
   "categories": {
     "alerts": {
       "name": "alerts",
@@ -30021,6 +30021,25 @@
   ],
   "totalRingtones": 250,
   "pullRequests": [
+    {
+      "number": 421,
+      "title": "Add NoCapTwin evil-twin herd-and-MITM payload",
+      "state": "open",
+      "merged": false,
+      "author": "B3SK4RR",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/318613567?v=4",
+      "authorUrl": "https://github.com/B3SK4RR",
+      "body": "### Summary\n**NoCapTwin** automates an end-to-end evil-twin MITM workflow on the WiFi Pineapple Pager:\n* **Clone & Herd:** Clones the Recon-selected AP (SSID + PSK) and forces clients over via broadcast and per-client deauth.\n* **Pin & MITM:** Maintains targeted deauth against the real AP so clients stay pinned, relays traffic through a real uplink, and runs full-packet capture (`br-lan` `.pcap`) + DNS/client logging.\n\n### Requirements & Limitations\n* **Two-radio setup:** Requires `radio0` (twin AP + uplink STA) and `radio1` (dedicated AP-free monitor/injector).\n* **Band & Security:** 2.4 GHz WPA2/WPA (and open) networks only.\n\n### Testing\n* **Hardware/Firmware:** Hak5 WiFi Pineapple Pager (Firmware: `2.0.0-stable`)\n* **Scenario:** Tested in an isolated lab setup using a mobile hotspot as the target 2.4 GHz WPA2 AP and a second smartphone as the connected client. Verified client deauth, roaming pin, upstream internet relay, `.pcap` capture, and clean state restoration on exit.\n\n### Disclaimer\nIntended strictly for authorized penetration testing and educational use on networks you own or have explicit permission to test.\n",
+      "createdAt": "2026-12-13T19:27:03Z",
+      "updatedAt": "2026-12-13T19:27:03Z",
+      "closedAt": null,
+      "mergedAt": null,
+      "htmlUrl": "https://github.com/hak5/wifipineapplepager-payloads/pull/421",
+      "repo": "wifipineapplepager-payloads",
+      "labels": [],
+      "comments": 0,
+      "draft": false
+    },
     {
       "number": 419,
       "title": "Add MeshGT LoRa Messenger 1.0.1",
