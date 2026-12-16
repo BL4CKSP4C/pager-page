@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-16T01:54:14.807Z",
+  "fetchedAt": "2026-12-16T13:09:56.656Z",
   "categories": {
     "alerts": {
       "name": "alerts",
@@ -30033,6 +30033,25 @@
   "totalRingtones": 250,
   "pullRequests": [
     {
+      "number": 422,
+      "title": "Add Hidden Network Reauth",
+      "state": "open",
+      "merged": false,
+      "author": "DaGromflomite",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/290567116?v=4",
+      "authorUrl": "https://github.com/DaGromflomite",
+      "body": "This adds **Hidden Network Reauth**, a `recon/access_point` payload for going after hidden networks.\n\nYou run it from Recon on a hidden AP. It locks onto the AP's channel, reauths every client on it (deauth, channel-switch, or both) to force a reconnect, runs a full capture so the association frame that carries the hidden name gets recorded, converts it with `hcxpcapngtool`, and drops it in loot under the real network name. It only reports success when the target AP's own handshake, with the SSID, actually lands in the file.\n\nIt sticks to the Pager's own payload commands and is laid out the same way as Channel Capture. It wants a WPA2 network with PMF off and at least one client connected. I wrote it for a real engagement and tested the whole thing on hardware (firmware 24.10.1).\n\nFiles: `library/recon/access_point/hidden_network_reauth/` (`payload.sh` + `README.md`).\n",
+      "createdAt": "2026-12-16T07:00:31Z",
+      "updatedAt": "2026-12-16T07:01:33Z",
+      "closedAt": null,
+      "mergedAt": null,
+      "htmlUrl": "https://github.com/hak5/wifipineapplepager-payloads/pull/422",
+      "repo": "wifipineapplepager-payloads",
+      "labels": [],
+      "comments": 0,
+      "draft": false
+    },
+    {
       "number": 163,
       "title": "Add 13 custom themes for the WiFi Pineapple Pager",
       "state": "open",
@@ -31627,15 +31646,15 @@
     },
     {
       "number": 383,
-      "title": "Update BluePine - v2.0 Pager FW 2.0 Compatibility",
+      "title": "Update BluePine - v2.1 Pager FW 2.0 Compatibility + Optimizations",
       "state": "open",
       "merged": false,
       "author": "cncartistsec",
       "authorAvatar": "https://avatars.githubusercontent.com/u/272505248?v=4",
       "authorUrl": "https://github.com/cncartistsec",
-      "body": "Updated GPS + Bluetooth functions for FW 2.0 updates along with Payload Start Prompt Image and a few fixes noted during testing.\r\n\r\n<img width=\"480\" height=\"222\" alt=\"payload_start\" src=\"https://github.com/user-attachments/assets/653d9708-88a8-4922-8c8d-82a9786d18a9\" />",
+      "body": "Updated GPS + Bluetooth functions for FW 2.0 updates along with Payload Start Prompt Image and a few fixes noted during testing.  Ensures Native GPS and GPSd are supported without interfering.\r\n\r\n<img width=\"480\" height=\"222\" alt=\"payload_start\" src=\"https://github.com/user-attachments/assets/653d9708-88a8-4922-8c8d-82a9786d18a9\" />",
       "createdAt": "2026-11-02T12:34:31Z",
-      "updatedAt": "2026-11-03T09:13:49Z",
+      "updatedAt": "2026-12-16T12:11:05Z",
       "closedAt": null,
       "mergedAt": null,
       "htmlUrl": "https://github.com/hak5/wifipineapplepager-payloads/pull/383",
