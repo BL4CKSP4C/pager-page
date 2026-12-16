@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-15T04:28:10.376Z",
+  "fetchedAt": "2026-12-16T01:54:14.807Z",
   "categories": {
     "alerts": {
       "name": "alerts",
@@ -30032,6 +30032,25 @@
   ],
   "totalRingtones": 250,
   "pullRequests": [
+    {
+      "number": 163,
+      "title": "Add 13 custom themes for the WiFi Pineapple Pager",
+      "state": "open",
+      "merged": false,
+      "author": "TabGrinder",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/176449851?v=4",
+      "authorUrl": "https://github.com/TabGrinder",
+      "body": "Hi everyone!\n\nI'd love to share a collection of 13 custom themes I've been working on for the WiFi Pineapple Pager.\n\nI wanted each theme to have its own personality while keeping the familiar Pager controls and navigation. I also spent some extra time on the smaller details, including the keyboards, lock screens, dialogs, and startup screens.\n\n## Included themes\n\n- Dune III\n- Halo\n- Star Wars\n- GTA VI\n- The Legend of Zelda\n- Apex Legends\n- Call of Duty\n- PUBG\n- Free Fire\n- Fortnite\n- Fortnite MEGA\n- Mortal Kombat\n- Fortnite The Island\n\n## What's included\n\n- Custom artwork and navigation elements\n- Six keyboard layouts per theme\n- Themed startup screens, lock screens, and dialogs\n- Individual previews, installation instructions, and credits\n\n## Testing\n\nI tested all 13 themes on my own WiFi Pineapple Pager, including menu navigation, keyboard input, and lock screens.\n\nThe themes target firmware 2.1.0-stable and use theme framework 0.9.\n\nAll changes are contained within the themes directory. Existing themes and repository files remain untouched.\n\n## Credits\n\nThese themes are based on Wargames by Hak5 and feature AI-generated fan artwork inspired by the respective franchises.\n\nEach theme includes individual credits and third-party notices.\n\n[Theme gallery and documentation](https://github.com/TabGrinder/wifi-pineapple-pager-themes)\n\nI'm happy to make any adjustments or split the collection into smaller pull requests if that makes the review easier.\n\nThanks for taking the time to check them out!",
+      "createdAt": "2026-12-15T22:32:44Z",
+      "updatedAt": "2026-12-15T22:32:44Z",
+      "closedAt": null,
+      "mergedAt": null,
+      "htmlUrl": "https://github.com/hak5/wifipineapplepager-themes/pull/163",
+      "repo": "wifipineapplepager-themes",
+      "labels": [],
+      "comments": 0,
+      "draft": false
+    },
     {
       "number": 421,
       "title": "Add NoCapTwin evil-twin herd-and-MITM payload",
