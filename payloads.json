@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-16T22:02:21.641Z",
+  "fetchedAt": "2026-12-17T04:38:15.525Z",
   "categories": {
     "alerts": {
       "name": "alerts",
@@ -30033,6 +30033,25 @@
   "totalRingtones": 250,
   "pullRequests": [
     {
+      "number": 423,
+      "title": "Add CINDER PET payload: Pwnagotchi-style WiFi handshake companion",
+      "state": "open",
+      "merged": false,
+      "author": "sinXne0",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/195513254?v=4",
+      "authorUrl": "https://github.com/sinXne0",
+      "body": "## Summary\n\nAdds **Cinder Pet** (`library/user/games/cinder-pet`), a standalone WiFi Pineapple Pager port of Cinder's companion game with a **Pwnagotchi-style autonomous WiFi handshake hunt** using the Pager's native PineAP stack.\n\n## What it does\n\n- Full Cinder Pet model: hunger/energy/bond/curiosity, 16 foods, nap/wake, play, petting, timed strike/dodge training, personalities, XP/levels/rewards, cosmetics, four drone skins, goals, journal, rare moments, offline progress floor/cap and schema-v2 atomic saves.\n- 480x222 `libpagerctl` UI with the original 208-frame companion artwork, Pager bitmap font, RTTTL sound/haptics and D-pad RGB LEDs.\n- **Auto Hunt (Pwnagotchi-style):** starts a handshake-enabled `pineapd` on `wlan1mon` (`--recon=true --handshakes=true --partialhandshakes=true`), polls `_pineap RECON APS/CLIENTS`, hops channels via `_pineap EXAMINE`, sends throttled targeted `_pineap DEAUTH` with a bounded broadcast fallback, skips APs with existing full handshakes, and watches `/root/loot/handshakes/*.22000`. Partial captures stay in rotation.\n- Main-screen **HUNT** quick action toggles handshake capture immediately (also available under `B -> Hunt` and `Settings -> Auto Hunt`).\n- Full handshake captures reward Cinder with XP, bond, ember bits, journal entries, victory/level-up animations and food drops: kibble each capture, berries every 2nd, fish every 5th, Moon Cookie every 10th. Capture streak persists in `pet.json`.\n- Live Auto Hunt screen shows interface/channel/band/uptime, APs, clients, partials, handshakes this run/total, deauths, associations, epoch, state, last capture and loot path.\n- Clean teardown: kills its `pineapd` worker, cancels `EXAMINE`, restores stock `pineapd` and restarts `pineapplepager`, including from a shell trap if Python crashes.\n- No uploads, no internet, no cloud. Handshakes remain in the Pager's normal loot directory and Pet state stays under `/mmc/root/loot/cinder-pet/pet.json`.\n- Pager runtime is bundled (`libpagerctl.so`/`pagerctl.py`, offline OpenWrt 24.10 Python 3.11 `ctypes`/`libffi` under `deps/`) so stock `python3-light` needs no extra Python packages. Runtime avoids `pathlib`/`urllib`/`dataclasses`/`tempfile` (the stock Pager image lacks `python3-urllib`).\n\n## Testing\n\n- 71 host tests pass (`python3 -m pytest -q tests`), covering core behavior, service/training/offline/save migration, hunt engine with a mocked PineAP/command runner, UI navigation/rendering at 480x222, auto-dim and handoff.\n- `ruff check --select F,E9 ...` clean.\n- `python3 pet.py --self-test` returns `Cinder Pet 1.2.0 self-test OK`.\n- No real deauth or RF transmission is performed in automated tests. Live Auto Hunt radio behavior should be verified on an authorized Pager test network on firmware 2.0.0+.\n\n## Authorized use only\n\nAuto Hunt sends deauthentication frames and runs handshake capture. Use only on networks you own or have explicit written authorization to test. Not for third-party networks.\n\n## Credits\n\n- Companion artwork and behavior reference: Cinder Pet companion asset pack (`assets/NOTICE.md`).\n- Pager hardware runtime: `pagerctl` by brAinphreAk / pineapple-pager-projects (MIT).\n- Offline ctypes/libffi modules extracted from OpenWrt 24.10.4 packages for `mipsel_24kc`.\n- Auto Hunt design inspired by Pwnagotchi and the PagerGotchi port's native PineAP command patterns.",
+      "createdAt": "2026-12-16T23:55:57Z",
+      "updatedAt": "2026-12-16T23:56:24Z",
+      "closedAt": null,
+      "mergedAt": null,
+      "htmlUrl": "https://github.com/hak5/wifipineapplepager-payloads/pull/423",
+      "repo": "wifipineapplepager-payloads",
+      "labels": [],
+      "comments": 0,
+      "draft": false
+    },
+    {
       "number": 422,
       "title": "Add Hidden Network Reauth",
       "state": "open",
@@ -38253,15 +38272,15 @@
     },
     {
       "number": 130,
-      "title": "games: DOOM & DOOM Deathmatch",
+      "title": "games: DOOM",
       "state": "open",
       "merged": false,
       "author": "lmacken",
       "authorAvatar": "https://avatars.githubusercontent.com/u/9980?v=4",
       "authorUrl": "https://github.com/lmacken",
-      "body": "Build script and patches can be found here:\r\nhttps://github.com/lmacken/doom-pager\r\n\r\nThis script downloads all of the source code needed, applies our patch and builds it. https://github.com/lmacken/doom-pager/blob/main/build.sh\r\n\r\n![doom2](https://github.com/user-attachments/assets/b3751def-0651-400d-9df7-88e28c1eced4)\r\n",
+      "body": "DOOM for the WiFi Pineapple Pager: native 480×222, sound and music, online deathmatch, and support for your own WADs. The shareware episode is included. 😈\n\n<img width=\"480\" height=\"222\" alt=\"DOOM on the WiFi Pineapple Pager\" src=\"https://raw.githubusercontent.com/lmacken/doom-pager/v7.0/img/title-doom1.png\" />\n\n**Current version: v7.0.** Firmware 2.1.0 or later is recommended.\n\n- 🎮 **Payload, build script and tests**: https://github.com/lmacken/doom-pager\n- ⚙️ **Engine source**: https://github.com/lmacken/doomgeneric-pager\n- 🔁 **Reproducible build**: clone the `v7.0` tag, run `tools/setup.sh`, then `./build.sh build`, and compare with `SHA256SUMS`\n- ⚖️ **License**: the engine is GPL-2.0. `doom1.wad` is id Software's unmodified shareware version 1.9, the only game data included\n- 🌐 **Network**: nothing is downloaded, and nothing goes online unless you pick Deathmatch\n\nBuilt on id Software's DOOM, Chocolate Doom, doomgeneric, Crispy Doom, Woof!, Doom Retro and DOSBox. See the [credits](https://github.com/lmacken/doom-pager/blob/v7.0/CHANGELOG.md#credits).\n",
       "createdAt": "2026-01-05T22:47:07Z",
-      "updatedAt": "2026-02-12T20:00:58Z",
+      "updatedAt": "2026-12-17T02:01:06Z",
       "closedAt": null,
       "mergedAt": null,
       "htmlUrl": "https://github.com/hak5/wifipineapplepager-payloads/pull/130",
