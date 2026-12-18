@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-18T03:53:58.534Z",
+  "fetchedAt": "2026-12-18T10:19:04.526Z",
   "categories": {
     "alerts": {
       "name": "alerts",
@@ -30042,7 +30042,7 @@
       "authorUrl": "https://github.com/TabGrinder",
       "body": "Hi everyone!\n\nThis is the last of the 13 themes I originally shared in #163.\n\nFor Fortnite The Island, I wanted to capture that familiar view of the island from the Battle Bus, with Peely waving in the foreground. I kept the navigation in a single row along the bottom to leave more room for the scenery.\n\nThis theme has its own artwork, layout, and installation folder, so it can be installed alongside the other two Fortnite themes.\n\n![Fortnite The Island Dashboard](https://raw.githubusercontent.com/TabGrinder/wifipineapplepager-themes/1e32a29bc9e3e94b2441dc6edda74fb367133834/themes/13_fortnite_the_island/preview.png)\n\n### What's included\n\n- Custom dashboard with single-row navigation\n- Six keyboard layouts\n- Themed startup and lock screens\n- Custom menus, dialogs, and status indicators\n- Installation instructions, previews, and credits\n\n### Testing\n\nI tested this theme on my own WiFi Pineapple Pager, including menu navigation, keyboard input, and lock screens.\n\n- Target firmware: 2.1.0-stable\n- Theme framework: 0.9\n\n### Credits\n\nBased on Wargames by Hak5, with AI-generated fan artwork inspired by Fortnite. Credits and third-party notices are included in the README.\n\nPortions of the materials used are trademarks and/or copyrighted works of Epic Games, Inc. All rights reserved by Epic. This material is not official and is not endorsed by Epic.\n\nAll changes are limited to `themes/13_fortnite_the_island/`.\n\nThanks for taking the time to look through these themes. I really appreciate it!",
       "createdAt": "2026-12-18T01:42:45Z",
-      "updatedAt": "2026-12-18T01:42:45Z",
+      "updatedAt": "2026-12-18T09:33:18Z",
       "closedAt": null,
       "mergedAt": null,
       "htmlUrl": "https://github.com/hak5/wifipineapplepager-themes/pull/177",
