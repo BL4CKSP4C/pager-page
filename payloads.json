@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-23T00:09:21.755Z",
+  "fetchedAt": "2026-12-23T08:18:23.172Z",
   "categories": {
     "alerts": {
       "name": "alerts",
@@ -30385,6 +30385,25 @@
   ],
   "totalRingtones": 250,
   "pullRequests": [
+    {
+      "number": 427,
+      "title": "Add Ashbound: The Hollow Crown (Neon Depths 1.1.0)",
+      "state": "open",
+      "merged": false,
+      "author": "sinXne0",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/195513254?v=4",
+      "authorUrl": "https://github.com/sinXne0",
+      "body": "## Summary\n\nAdds **Ashbound: The Hollow Crown (Neon Depths 1.1.0)** under `library/user/games/ashbound/` — an original dark fantasy action dungeon crawler for the WiFi Pineapple Pager (480×222).\n\n- Three hero classes, ten neon-lit depths, horde waves, ten bosses, rare loot/rune hunting, shops, equipment and checkpoint saves.\n- 158 pre-rendered RGBA sprites/backgrounds including animated torches/portals; 480×222 pagerctl framebuffer UI with 25 FPS target.\n- Self-contained payload: bundled PAGERCTL (libpagerctl.so + pagerctl.py, MIT) and offline ctypes/libffi runtime for Pager 2.0.0; no network access, no extra radios.\n- Launcher handles Pager temp-copy execution and PAGERCTL lookup, shows log tail on failure, and restores the Pager UI on exit.\n\n## Testing\n\n- Verified launch/title render and clean exit on a physical WiFi Pineapple Pager 2.0.0 (Python 3.11.18).\n- Host-rendered all 3 classes, all 10 floors, all menu/state screens and all 158 assets.\n- `bash -n payload.sh` / `sh -n pagerctl.sh` / Python compile checks pass.\n- Original game code and art by sinXne0. PAGERCTL attribution and MIT notices are included under `lib/` and `deps/`.",
+      "createdAt": "2026-12-23T03:58:36Z",
+      "updatedAt": "2026-12-23T03:58:36Z",
+      "closedAt": null,
+      "mergedAt": null,
+      "htmlUrl": "https://github.com/hak5/wifipineapplepager-payloads/pull/427",
+      "repo": "wifipineapplepager-payloads",
+      "labels": [],
+      "comments": 0,
+      "draft": false
+    },
     {
       "number": 178,
       "title": "Add Octactical theme",
