@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-22T18:44:23.956Z",
+  "fetchedAt": "2026-12-23T00:09:21.755Z",
   "categories": {
     "alerts": {
       "name": "alerts",
@@ -30385,6 +30385,25 @@
   ],
   "totalRingtones": 250,
   "pullRequests": [
+    {
+      "number": 178,
+      "title": "Add Octactical theme",
+      "state": "open",
+      "merged": false,
+      "author": "jrhayward93",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/269924256?v=4",
+      "authorUrl": "https://github.com/jrhayward93",
+      "body": "Adds the **Octactical** theme (`theme_framework_version: 0.9`, based on Hak5 `wargames` v2.0.0) — a minimalist tactical obsidian (`#0B0E14`), neon purple (`#7C4DFF` / `#B28CFF`), and electric cyan (`#00E5FF`) full-OS overhaul featuring a Cyber-Octopus mascot juggling a mini cyberdeck, dual-antenna Wi-Fi RF unit, glowing pineapple, and a tactical Rubber Ducky in shades.\n\nIncludes:\n- Custom Main Dashboard, 4-frame animated boot splash, lock screen, buttons locked screen, and 4-frame animated spinner\n- Restyled PineAP, Settings, Alerts (purple/cyan radar), Payloads, Pager Portal, Recon, Payload Log, Power Radar, Dialogs, Toggles, and all 6 On-Screen Keyboards\n- 9 rendered screen previews in `themes/octactical/screenshots/` + full `README.md`\n\nTested visually across all menus, dialogs, boot/lock screens, and keyboards on real WiFi Pineapple Pager hardware. This is my first Pager theme build & community submission (built as a hardware enthusiast with AI-assisted artwork/scripting) — feedback is always welcome!",
+      "createdAt": "2026-12-22T23:05:22Z",
+      "updatedAt": "2026-12-22T23:05:22Z",
+      "closedAt": null,
+      "mergedAt": null,
+      "htmlUrl": "https://github.com/hak5/wifipineapplepager-themes/pull/178",
+      "repo": "wifipineapplepager-themes",
+      "labels": [],
+      "comments": 0,
+      "draft": false
+    },
     {
       "number": 425,
       "title": "Add Evil WPA Setup payload (interception)",
