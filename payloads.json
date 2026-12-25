@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-25T13:01:58.426Z",
+  "fetchedAt": "2026-12-25T19:33:23.516Z",
   "categories": {
     "alerts": {
       "name": "alerts",
@@ -35591,15 +35591,15 @@
     {
       "number": 258,
       "title": "mod: append AP/SSID to Hackstats",
-      "state": "open",
+      "state": "closed",
       "merged": false,
       "author": "lukeswitz",
       "authorAvatar": "https://avatars.githubusercontent.com/u/10099969?v=4",
       "authorUrl": "https://github.com/lukeswitz",
       "body": "**Use Case**: View the AP/SSID of `.pcap` files without cross-referencing MAC \r\n\r\n- Adds a line with `pcap | SSID/AP` \r\n- Unifies loot dir variable",
       "createdAt": "2026-02-04T18:31:34Z",
-      "updatedAt": "2026-02-26T11:12:21Z",
-      "closedAt": null,
+      "updatedAt": "2026-12-25T17:43:07Z",
+      "closedAt": "2026-12-25T17:43:07Z",
       "mergedAt": null,
       "htmlUrl": "https://github.com/hak5/wifipineapplepager-payloads/pull/258",
       "repo": "wifipineapplepager-payloads",
