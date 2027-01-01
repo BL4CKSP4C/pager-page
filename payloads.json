@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-01T01:11:28.368Z",
+  "fetchedAt": "2027-01-01T09:17:36.995Z",
   "categories": {
     "alerts": {
       "name": "alerts",
@@ -30385,6 +30385,25 @@
   ],
   "totalRingtones": 250,
   "pullRequests": [
+    {
+      "number": 432,
+      "title": "Add Pager Jukebox payload",
+      "state": "open",
+      "merged": false,
+      "author": "rootjunky",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/23104715?v=4",
+      "authorUrl": "https://github.com/rootjunky",
+      "body": "Adds **Pager Jukebox** under `library/user/general/pager_jukebox/` — a full-screen, Shard-themed music player for the WiFi Pineapple Pager (firmware 2.1.0).\n\n**Features**\n- Plays **.mp3** (via `pwmplay`) and **.rtttl** ringtones (parsed and played note-by-note straight on the buzzer sysfs, for full skip/pause/progress).\n- Two **switchable source folders** (`/mmc/root/mp3` and `/mmc/root/ringtones`), toggled live with **UP/DOWN**; switching to an empty folder shows an on-screen notice with the folder path.\n- Live **\"now playing\" UI** on `/dev/fb0`: real track title, position counter, pink progress bar and MM:SS times.\n- **Fast on-device Lua compositor** (auto-installed once via `opkg install -d mmc lua`, persisted to `/mmc`), with a pure-bash fallback for offline use.\n- **First-run setup**: creates the source folders and warns clearly if anything is missing (no audio, no Lua, wrong firmware).\n\n**Controls**: A = play/pause · LEFT/RIGHT = prev/next · UP/DOWN = switch folder · B = exit.\n\nTested end-to-end on-device (both file types, folder switching, empty-folder notice, clean exit). UI assets are pre-rendered on a computer with the included `tools/gen_ui.py` (Pillow); the Pager has no Python on-device.",
+      "createdAt": "2027-01-01T07:18:27Z",
+      "updatedAt": "2027-01-01T07:18:27Z",
+      "closedAt": null,
+      "mergedAt": null,
+      "htmlUrl": "https://github.com/hak5/wifipineapplepager-payloads/pull/432",
+      "repo": "wifipineapplepager-payloads",
+      "labels": [],
+      "comments": 0,
+      "draft": false
+    },
     {
       "number": 431,
       "title": "Add Probe the Skies 1.0.0",
