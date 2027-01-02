@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-01T23:16:40.009Z",
+  "fetchedAt": "2027-01-02T04:49:25.624Z",
   "categories": {
     "alerts": {
       "name": "alerts",
@@ -30385,6 +30385,25 @@
   ],
   "totalRingtones": 250,
   "pullRequests": [
+    {
+      "number": 433,
+      "title": "Add CYT Pager 0.5.0",
+      "state": "open",
+      "merged": false,
+      "author": "mfabijanic",
+      "authorAvatar": "https://avatars.githubusercontent.com/u/3000364?v=4",
+      "authorUrl": "https://github.com/mfabijanic",
+      "body": "Warns you when the same Wi-Fi or Bluetooth device keeps appearing around you in different places. It runs in the background on the Pager and alerts with a message and vibration.\n\n- **Passive:** it reads what Recon and the Pager's Bluetooth service already hear. It transmits nothing and never writes to their databases.\n- **Places:** from GPS, or without it from the access points around you.\n- **Trackers:** recognizes Apple Find My, Google Find Hub, Tile, Samsung SmartTag and DULT.\n- **Few repeated alerts:** one per device, and another only if it turns up at yet another place. Known devices can be excluded from the menu.\n\n**Category:** `library/user/reconnaissance/cyt-pager`\n\n**Tested on** a WiFi Pineapple Pager with firmware 2.0.0 and newer, including an installation without Python.\n\n**Dependencies:** Python 3. If it is missing, the payload asks before it installs it to the MMC with `opkg`. All code is included; nothing else is downloaded. No configuration is required.\n\n**Credits:** the idea and the detection rules come from [Chasing-Your-Tail-NG](https://github.com/ArgeliusLabs/Chasing-Your-Tail-NG) (MIT). The code is new. #294 is a separate implementation of the same idea by another author.\n\nSource and an optional laptop application: https://github.com/mfabijanic/cyt-pager (GPL-3.0)\n\n🤖 Generated with [Claude Code](https://claude.com/claude-code)\n",
+      "createdAt": "2027-01-02T01:25:40Z",
+      "updatedAt": "2027-01-02T01:25:40Z",
+      "closedAt": null,
+      "mergedAt": null,
+      "htmlUrl": "https://github.com/hak5/wifipineapplepager-payloads/pull/433",
+      "repo": "wifipineapplepager-payloads",
+      "labels": [],
+      "comments": 0,
+      "draft": false
+    },
     {
       "number": 432,
       "title": "Add Pager Jukebox payload",
